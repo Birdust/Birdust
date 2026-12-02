@@ -104,7 +104,7 @@ def info_lines(today):
         [],
         header("- Contact"),
         field("Email", "djswl0922@gmail.com"),
-        field("Resume", "birdust.github.io/resume"),
+        field("Resume", "birdust.github.io/resume_dev/backend"),
     ]
 
 
